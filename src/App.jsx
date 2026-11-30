@@ -4,6 +4,7 @@ import { ScrollToPlugin } from 'gsap/ScrollToPlugin';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import { SiteFooter, SiteHeader } from './components/SiteChrome.jsx';
+import AmbientBackground from './components/AmbientBackground.jsx';
 import { ArrowIcon, BrandVisual } from './components/PageElements.jsx';
 import AboutPage from './pages/AboutPage.jsx';
 import ApproachPage from './pages/ApproachPage.jsx';
@@ -388,6 +389,7 @@ function App() {
   };
 
   return <div className="app-shell" ref={appRef}>
+    <AmbientBackground />
     <div id="top" />
     <SiteHeader route={route} menuOpen={menuOpen} onToggleMenu={() => setMenuOpen((open) => !open)} onNavigate={() => setMenuOpen(false)} />
     <main id="main-content">

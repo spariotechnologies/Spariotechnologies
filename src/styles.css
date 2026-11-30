@@ -20,6 +20,12 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: auto; scroll-padding-top: 92px; }
 body { min-width: 320px; margin: 0; background: var(--paper); }
+.app-shell { position: relative; isolation: isolate; }
+.ambient-background { position: fixed; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
+.ambient-background-shape { position: absolute; width: clamp(330px, 56vw, 760px); aspect-ratio: 1; border-radius: 50%; will-change: transform; }
+.ambient-background-shape-primary { top: -28vh; right: -18vw; background: radial-gradient(circle, rgba(16,138,196,.09) 0%, rgba(112,198,233,.05) 38%, transparent 72%); }
+.ambient-background-shape-secondary { bottom: -40vh; left: -19vw; width: clamp(340px, 50vw, 700px); background: radial-gradient(circle, rgba(16,138,196,.065) 0%, rgba(112,198,233,.035) 42%, transparent 73%); }
+#main-content, .site-footer { position: relative; z-index: 1; }
 button, input { font: inherit; }
 button { color: inherit; }
 a { color: inherit; text-decoration: none; }
