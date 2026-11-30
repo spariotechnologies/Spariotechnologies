@@ -10,7 +10,7 @@ const navigation = [
   { to: "/solutions", label: "Solutions" },
   { to: "/projects", label: "Projects" },
   { to: "/approach", label: "Our approach" },
-  /*{ to: '/team', label: 'Our team' },*/
+  { to: "/team", label: "Our team" },
   { to: "/about", label: "About" },
   { to: "/clients", label: "Who we serve" },
 ];
@@ -76,8 +76,8 @@ export function SiteFooter() {
         <div className="footer-brand-block">
           <BrandMark light />
           <p>
-            Spario Technologies provides software development, IT consultancy
-            and digital solutions for public and private organizations.
+            Spario Technologies designs, develops and supports digital systems
+            for government institutions, enterprises, NGOs, SMEs and private organizations.
           </p>
           <a className="footer-email" href="mailto:spariotechnologies@gmail.com">
             spariotechnologies@gmail.com <ArrowIcon diagonal />

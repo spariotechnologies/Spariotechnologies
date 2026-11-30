@@ -1,5 +1,5 @@
 import { projectExamples } from '../projectsData.js';
-import { ArrowIcon, ContactBand, Eyebrow, PageHeading, RouteLink, SectionHeading } from '../components/PageElements.jsx';
+import { ArrowIcon, ContactBand, PageHero, RouteLink, SectionHeading } from '../components/PageElements.jsx';
 import './projects.css';
 
 function ProjectCard({ project }) {
@@ -19,11 +19,22 @@ function ProjectCard({ project }) {
 }
 
 export default function ProjectsPage() {
+  const featuredProject = projectExamples[0];
+
   return <article className="route-page projects-page">
-   
+    <PageHero
+      kicker="Project examples · Software and digital services"
+      before="Practical ideas,"
+      accent="clearly scoped."
+      description="Explore representative software and digital-solution scopes. Each engagement is defined around an organization’s requirements, systems and operating context."
+      image={featuredProject.image}
+      imageAlt={featuredProject.imageAlt}
+      imageLabel="Software platforms · Business systems · Digital services"
+      imageClass="projects-hero-image"
+    />
 
     <section className="page-section container project-listing-section">
-      <div className="section-intro-row"><SectionHeading eyebrow="Solution portfolio" title="Examples of what" accent="we can scope and build." description="These examples show the types of systems, integrations and workflows Spario Technologies can discuss with organizations." /></div>
+      <div className="section-intro-row"><SectionHeading eyebrow="Illustrative project scopes" title="Examples of systems" accent="we can plan and build." description="These examples explain common requirements, features and service areas. They are illustrative scopes, not claims of completed client engagements." /></div>
       <div className="project-grid" data-stagger-group>
         {projectExamples.map((project) => <ProjectCard project={project} key={project.slug} />)}
       </div>

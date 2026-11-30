@@ -3,9 +3,9 @@ import { ServiceCard } from '../components/SiteCards.jsx';
 import { ContactBand, Eyebrow, PageHero, RouteLink, SectionHeading } from '../components/PageElements.jsx';
 
 const deliveryPrinciples = [
-  { title: 'Start with requirements', copy: 'We clarify users, workflows, existing technology, constraints and the outcomes the system needs to support.' },
-  {  title: 'Fit the solution to the environment', copy: 'We consider integrations, data, access, security and operating context as part of the technical plan.' },
-  {  title: 'Support use over time', copy: 'Deployment can include documentation, training, technical support, upgrades and maintenance.' },
+  { number: '01', title: 'Start with requirements', copy: 'We clarify users, workflows, existing technology, constraints and the outcomes the system needs to support.' },
+  { number: '02', title: 'Fit the solution to the environment', copy: 'We consider integrations, data, access, security and operating context as part of the technical plan.' },
+  { number: '03', title: 'Support use over time', copy: 'Deployment can include documentation, training, technical support, upgrades and maintenance.' },
 ];
 
 export default function ServicesPage() {
@@ -22,7 +22,7 @@ export default function ServicesPage() {
 
     <section className="page-section container">
       <div className="section-intro-row">
-        <SectionHeading  title="Choose a service," accent="We Ready to Build" description="Bring us a defined requirement or an early technology challenge. We will help identify the right scope and capabilities." />
+        <SectionHeading eyebrow="Services and capabilities" title="Choose the support" accent="your organization needs." description="From planning and custom development to integration and long-term support, each engagement starts with your business requirements." />
       </div>
       <div className="service-grid service-grid-3" data-stagger-group>
         {services.map((service) => <ServiceCard service={service} key={service.number} />)}

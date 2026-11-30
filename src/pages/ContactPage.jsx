@@ -33,8 +33,8 @@ export default function ContactPage() {
       form.get('details'),
     ].join('\n');
 
-    window.location.href = `mailto:hello@spario.studio?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setStatus('Your email app should open with the project details. If it does not, email hello@spario.studio.');
+    window.location.href = `mailto:spariotechnologies@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setStatus('Your email app should open with the project details. If it does not, email spariotechnologies@gmail.com.');
   };
 
   return <article className="route-page contact-page">
@@ -45,7 +45,7 @@ export default function ContactPage() {
         <p className="page-lead" data-page-intro>Tell us what your organization needs from software, IT consultancy or digital technology. A short outline is enough to start a business inquiry.</p>
         <div className="contact-quick-details" data-page-intro>
           <span className="contact-detail-label">Prefer email?</span>
-          <a href="mailto:hello@spario.studio">hello@spario.studio <ArrowIcon diagonal /></a>
+          <a href="mailto:spariotechnologies@gmail.com">spariotechnologies@gmail.com <ArrowIcon diagonal /></a>
           <span className="contact-detail-location">Spario Technologies · Software and IT services</span>
         </div>
       </div>

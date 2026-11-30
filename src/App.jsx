@@ -39,7 +39,7 @@ const routePages = {
   '/': {
     component: HomePage,
     title: 'Spario Technologies | Software Development and IT Consultancy',
-    description: 'Spario Technologies provides custom software development, web and mobile applications, IT consultancy, business automation, cloud, AI and software support.',
+    description: 'Spario Technologies designs, develops and supports custom software, web and mobile applications, IT consultancy, automation, cloud, AI and digital solutions for organizations.'
   },
   '/services': {
     component: ServicesPage,
@@ -53,7 +53,7 @@ const routePages = {
   },
   '/projects': {
     component: ProjectsPage,
-    title: 'Illustrative Software Project Scopes | Spario Technologies',
+    title: 'Software Project Examples and Scopes | Spario Technologies',
     description: 'Explore illustrative software project scopes for portals, recruitment systems, e-commerce, business operations, cloud infrastructure and AI-enabled workflows.',
   },
   '/approach': {
@@ -69,13 +69,13 @@ const routePages = {
   '/clients': {
     component: ClientsPage,
     title: 'Who We Serve | Spario Technologies',
-    description: 'Spario Technologies provides software and IT services to government institutions, corporate organizations, SMEs and private businesses.',
+    description: 'Spario Technologies provides software development, IT consultancy and digital solutions for government institutions, enterprises, NGOs, SMEs and private organizations.'
   },
-  /*'/team': {
+  '/team': {
     component: TeamPage,
-    title: 'Our Team and Technology Expertise | Spario Technologies',
-    description: 'Explore the analysis, software engineering, cloud, data, support and knowledge-transfer capabilities that contribute to Spario Technologies projects.',
-  },*/
+    title: 'Our Team and Delivery Capabilities | Spario Technologies',
+    description: 'Meet the Spario Technologies team and explore the business analysis, software engineering, cloud, data and technical support capabilities behind our work.',
+  },
   '/contact': {
     component: ContactPage,
     title: 'Contact Spario Technologies | Business Inquiries',
