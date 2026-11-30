@@ -10,23 +10,23 @@ export default function AmbientBackground() {
 
     motion.add('(prefers-reduced-motion: no-preference)', () => {
       gsap.to('[data-ambient-shape="primary"]', {
-        x: -30,
-        y: 24,
-        scale: 1.06,
-        rotation: 4,
-        duration: 24,
+        x: -78,
+        y: 52,
+        scale: 1.14,
+        rotation: 6,
+        duration: 11.5,
         ease: 'sine.inOut',
         repeat: -1,
         yoyo: true,
       });
 
       gsap.to('[data-ambient-shape="secondary"]', {
-        x: 26,
-        y: -22,
-        scale: 1.08,
-        rotation: -5,
-        duration: 29,
-        delay: 1.5,
+        x: 72,
+        y: -56,
+        scale: 1.13,
+        rotation: -7,
+        duration: 13.5,
+        delay: 0.8,
         ease: 'sine.inOut',
         repeat: -1,
         yoyo: true,
