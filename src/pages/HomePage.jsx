@@ -1,6 +1,7 @@
 import { approachSteps, clientSectors, deliveryModels, services, solutionAreas } from '../siteData.js';
 import { DeliveryModelCard, ProcessCard, SectorCard, ServiceCard, SolutionCard } from '../components/SiteCards.jsx';
 import { ArrowIcon, ContactBand, Eyebrow, PageHero, RouteLink, SectionHeading } from '../components/PageElements.jsx';
+import StrategyMarquee from '../components/StrategyMarquee.jsx';
 
 export default function HomePage() {
   return <article className="route-page home-page">
@@ -14,6 +15,8 @@ export default function HomePage() {
       imageLabel="Software development · IT consultancy · digital solutions"
       imageClass="home-hero-image"
     />
+
+    <StrategyMarquee />
 
     <section className="client-ribbon container" data-scroll-reveal aria-label="Organizations Spario serves">
       <span>Technology services for</span>
