@@ -71,11 +71,11 @@ const routePages = {
     title: 'Who We Serve | Spario Technologies',
     description: 'Spario Technologies provides software and IT services to government institutions, corporate organizations, SMEs and private businesses.',
   },
-  '/team': {
+  /*'/team': {
     component: TeamPage,
     title: 'Our Team and Technology Expertise | Spario Technologies',
     description: 'Explore the analysis, software engineering, cloud, data, support and knowledge-transfer capabilities that contribute to Spario Technologies projects.',
-  },
+  },*/
   '/contact': {
     component: ContactPage,
     title: 'Contact Spario Technologies | Business Inquiries',

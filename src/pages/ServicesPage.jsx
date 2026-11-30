@@ -3,9 +3,9 @@ import { ServiceCard } from '../components/SiteCards.jsx';
 import { ContactBand, Eyebrow, PageHero, RouteLink, SectionHeading } from '../components/PageElements.jsx';
 
 const deliveryPrinciples = [
-  { number: '01', title: 'Start with requirements', copy: 'We clarify users, workflows, existing technology, constraints and the outcomes the system needs to support.' },
-  { number: '02', title: 'Fit the solution to the environment', copy: 'We consider integrations, data, access, security and operating context as part of the technical plan.' },
-  { number: '03', title: 'Support use over time', copy: 'Deployment can include documentation, training, technical support, upgrades and maintenance.' },
+  { title: 'Start with requirements', copy: 'We clarify users, workflows, existing technology, constraints and the outcomes the system needs to support.' },
+  {  title: 'Fit the solution to the environment', copy: 'We consider integrations, data, access, security and operating context as part of the technical plan.' },
+  {  title: 'Support use over time', copy: 'Deployment can include documentation, training, technical support, upgrades and maintenance.' },
 ];
 
 export default function ServicesPage() {
@@ -17,14 +17,12 @@ export default function ServicesPage() {
       description="Custom software, web and mobile development, consultancy and support for organizations delivering services and managing business processes."
       image="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=88&w=1400"
       imageAlt="Technology professionals discussing a project plan"
-      imageLabel="From technology advice to software support"
       imageClass="services-hero-image"
     />
 
     <section className="page-section container">
       <div className="section-intro-row">
-        <SectionHeading eyebrow="Eight connected capabilities" title="Choose a service," accent="or combine them." description="Bring us a defined requirement or an early technology challenge. We will help identify the right scope and capabilities." />
-        <div className="services-page-aside"><span>01—08</span><p>Software · web · mobile · IT · automation · cloud · AI · support</p></div>
+        <SectionHeading  title="Choose a service," accent="We Ready to Build" description="Bring us a defined requirement or an early technology challenge. We will help identify the right scope and capabilities." />
       </div>
       <div className="service-grid service-grid-3" data-stagger-group>
         {services.map((service) => <ServiceCard service={service} key={service.number} />)}

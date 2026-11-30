@@ -1,59 +1,35 @@
 export const services = [
+  
   {
-    number: '01',
-    title: 'Software Development',
-    category: 'Custom systems',
-    value: 'Software designed around your operating model, data and business rules.',
-    application: 'Enterprise applications · Business management systems',
-  },
-  {
-    number: '02',
     title: 'Web Development',
     category: 'Web platforms',
     value: 'Responsive digital platforms for customers, staff and business partners.',
-    application: 'Corporate websites · Portals · E-commerce',
   },
   {
-    number: '03',
     title: 'Mobile Application Development',
     category: 'Mobile apps',
     value: 'Android, iOS and cross-platform apps that bring services to mobile users.',
-    application: 'Customer apps · Field tools · Service applications',
   },
   {
-    number: '04',
     title: 'IT Consultancy',
     category: 'Technology advisory',
     value: 'Practical technology guidance for modernization, integration and investment decisions.',
-    application: 'IT strategy · Digital transformation · Systems integration',
   },
   {
-    number: '05',
     title: 'Business Automation',
     category: 'Connected workflows',
     value: 'Connect routine work with systems that reduce manual handoffs and improve visibility.',
-    application: 'Workflow automation · HR · Recruitment · CRM · ERP',
   },
   {
-    number: '06',
     title: 'Cloud and Database Solutions',
     category: 'Cloud and data',
     value: 'Plan cloud, hosting and database foundations around your security and operating needs.',
-    application: 'Cloud infrastructure · Database management · Hosting',
   },
+
   {
-    number: '07',
-    title: 'Artificial Intelligence',
-    category: 'Applied AI',
-    value: 'Integrate AI into useful business workflows, with clear human oversight and purpose.',
-    application: 'AI integration · Intelligent automation · Business assistants',
-  },
-  {
-    number: '08',
     title: 'Software Maintenance',
     category: 'Support and continuity',
     value: 'Keep business software current with technical support, upgrades and security maintenance.',
-    application: 'Technical support · Upgrades · Security · Maintenance',
   },
 ];
 

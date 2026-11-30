@@ -1,4 +1,28 @@
 .project-index-hero .page-hero-copy { max-width: 620px; }
+
+.project-detail-hero-image {
+  min-height: 380px;
+  height: clamp(380px, 40vw, 500px);
+}
+
+.project-detail-hero-image img {
+  object-fit: contain;
+  background: #e3ecef;
+}
+
+@media (max-width: 760px) {
+  .project-detail-hero-image {
+    min-height: 300px;
+    height: min(70vw, 440px);
+  }
+}
+
+@media (max-width: 440px) {
+  .project-detail-hero-image {
+    min-height: 260px;
+    height: min(65vw, 380px);
+  }
+}
 .project-truth-note, .project-detail-truth { display: flex; align-items: flex-start; gap: 9px; color: #718086; font-size: 9px; line-height: 1.65; }
 .project-truth-note { max-width: 450px; margin-top: 21px; }
 .project-truth-dot { display: inline-block; width: 7px; height: 7px; flex: 0 0 auto; margin-top: 3px; border-radius: 50%; background: var(--brand); }
