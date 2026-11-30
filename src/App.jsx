@@ -332,6 +332,8 @@ function App() {
     gsap.to(target, { y: card ? -5 : -2, duration: MOTION.hoverIn, ease: 'power3.out', overwrite: 'auto' });
     const image = target.querySelector('.image-frame img, .project-card-image img');
     if (image && card) gsap.to(image, { scale: 1.045, duration: MOTION.imageHover, ease: 'power2.out', overwrite: 'auto' });
+    const cardIcon = card ? target.querySelector('[data-card-icon]') : null;
+    if (cardIcon) gsap.to(cardIcon, { scale: 1.08, rotation: 4, transformOrigin: '50% 50%', duration: MOTION.hoverIn, ease: 'back.out(2.4)', overwrite: 'auto' });
     const detail = target.querySelector('.motion-arrow, .button svg, .footer-email svg, .back-top span, .project-image-arrow, .project-card-action svg');
     if (detail) gsap.to(detail, { x: 4, duration: MOTION.detailHover, ease: 'power2.out', overwrite: 'auto' });
   });
@@ -344,10 +346,12 @@ function App() {
     if (event.type.startsWith('pointer') && !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const image = target.querySelector('.image-frame img, .project-card-image img');
+    const cardIcon = target.querySelector('[data-card-icon]');
     const detail = target.querySelector('.motion-arrow, .button svg, .footer-email svg, .back-top span, .project-image-arrow, .project-card-action svg');
     const duration = reducedMotion ? 0 : MOTION.hoverOut;
     gsap.to(target, { y: 0, duration, ease: 'power2.out', overwrite: 'auto' });
     if (image) gsap.to(image, { scale: 1, duration, ease: 'power2.out', overwrite: 'auto' });
+    if (cardIcon) gsap.to(cardIcon, { scale: 1, rotation: 0, duration, ease: 'power2.out', overwrite: 'auto' });
     if (detail) gsap.to(detail, { x: 0, duration, ease: 'power2.out', overwrite: 'auto' });
   });
 
