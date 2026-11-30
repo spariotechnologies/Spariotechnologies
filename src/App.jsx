@@ -4,6 +4,7 @@ import { ScrollToPlugin } from 'gsap/ScrollToPlugin';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 import { SiteFooter, SiteHeader } from './components/SiteChrome.jsx';
+import AmbientBackground from './components/AmbientBackground.jsx';
 import { ArrowIcon, BrandVisual } from './components/PageElements.jsx';
 import AboutPage from './pages/AboutPage.jsx';
 import ApproachPage from './pages/ApproachPage.jsx';
@@ -18,6 +19,20 @@ import TeamPage from './pages/TeamPage.jsx';
 import { findProjectExample } from './projectsData.js';
 
 gsap.registerPlugin(useGSAP, ScrollTrigger, ScrollToPlugin);
+
+const MOTION = {
+  routeEnter: 0.42,
+  eyebrowEnter: 0.37,
+  titleEnter: 0.68,
+  introEnter: 0.46,
+  heroImageEnter: 0.82,
+  scrollReveal: 0.7,
+  staggerReveal: 0.66,
+  hoverIn: 0.24,
+  hoverOut: 0.25,
+  imageHover: 0.38,
+  detailHover: 0.22,
+};
 
 const routePages = {
   '/': {
@@ -134,14 +149,14 @@ function RouteMotion({ children, route, transitioning, curtainRef, onTransitionC
       });
 
       entrance
-        .fromTo(page, { autoAlpha: 0, y: 17 }, { autoAlpha: 1, y: 0, duration: 0.42, clearProps: 'opacity,visibility,transform' })
-        .fromTo(page.querySelector('.page-hero .eyebrow'), { autoAlpha: 0, y: 11 }, { autoAlpha: 1, y: 0, duration: 0.37, clearProps: 'opacity,visibility,transform' }, '-=0.14')
-        .fromTo(titleWords, { autoAlpha: 0, yPercent: 115, rotate: 1.5 }, { autoAlpha: 1, yPercent: 0, rotate: 0, duration: 0.68, stagger: 0.045, ease: 'power4.out', clearProps: 'opacity,visibility,transform' }, '-=0.12')
-        .fromTo(heroIntro, { autoAlpha: 0, y: 15 }, { autoAlpha: 1, y: 0, duration: 0.46, stagger: 0.08, clearProps: 'opacity,visibility,transform' }, '-=0.38');
+        .fromTo(page, { autoAlpha: 0, y: 17 }, { autoAlpha: 1, y: 0, duration: MOTION.routeEnter, clearProps: 'opacity,visibility,transform' })
+        .fromTo(page.querySelector('.page-hero .eyebrow'), { autoAlpha: 0, y: 11 }, { autoAlpha: 1, y: 0, duration: MOTION.eyebrowEnter, clearProps: 'opacity,visibility,transform' }, '-=0.14')
+        .fromTo(titleWords, { autoAlpha: 0, yPercent: 115, rotate: 1.5 }, { autoAlpha: 1, yPercent: 0, rotate: 0, duration: MOTION.titleEnter, stagger: 0.045, ease: 'power4.out', clearProps: 'opacity,visibility,transform' }, '-=0.12')
+        .fromTo(heroIntro, { autoAlpha: 0, y: 15 }, { autoAlpha: 1, y: 0, duration: MOTION.introEnter, stagger: 0.08, clearProps: 'opacity,visibility,transform' }, '-=0.38');
 
       if (heroImage) {
         entrance.fromTo(heroImage, { autoAlpha: 0, y: 22, scale: 0.985, clipPath: 'inset(4% 0 4% 0)' }, {
-          autoAlpha: 1, y: 0, scale: 1, clipPath: 'inset(0% 0 0% 0)', duration: 0.82,
+          autoAlpha: 1, y: 0, scale: 1, clipPath: 'inset(0% 0 0% 0)', duration: MOTION.heroImageEnter,
           ease: 'power3.out', clearProps: 'opacity,visibility,transform,clipPath',
         }, '-=0.65');
         const heroImageElement = heroImage.querySelector('img');
@@ -163,7 +178,7 @@ function RouteMotion({ children, route, transitioning, curtainRef, onTransitionC
         gsap.fromTo(element, { autoAlpha: 0, y: conditions.compact ? 20 : 30 }, {
           autoAlpha: 1,
           y: 0,
-          duration: 0.7,
+          duration: MOTION.scrollReveal,
           ease: 'power3.out',
           clearProps: 'opacity,visibility,transform',
           scrollTrigger: { trigger: element, start: 'top 86%', once: true },
@@ -177,7 +192,7 @@ function RouteMotion({ children, route, transitioning, curtainRef, onTransitionC
           autoAlpha: 1,
           y: 0,
           scale: 1,
-          duration: 0.66,
+          duration: MOTION.staggerReveal,
           stagger: conditions.compact ? 0.07 : 0.1,
           ease: 'power3.out',
           clearProps: 'opacity,visibility,transform',
@@ -280,7 +295,10 @@ function App() {
     setMenuOpen(false);
     if (transitioningRef.current) return;
     if (nextRoute === routeRef.current) {
-      if (nextRoute === '/') gsap.to(window, { duration: 0.68, ease: 'power2.inOut', scrollTo: { y: 0, autoKill: true } });
+      if (nextRoute === '/') {
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        gsap.to(window, { duration: reducedMotion ? 0 : 0.68, ease: 'power2.inOut', scrollTo: { y: 0, autoKill: true } });
+      }
       return;
     }
 
@@ -310,11 +328,11 @@ function App() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const card = target.hasAttribute('data-hover-card');
-    gsap.to(target, { y: card ? -5 : -2, duration: 0.24, ease: 'power3.out', overwrite: 'auto' });
-    const image = target.querySelector('.image-frame img');
-    if (image && card) gsap.to(image, { scale: 1.045, duration: 0.38, ease: 'power2.out', overwrite: 'auto' });
-    const detail = target.querySelector('.motion-arrow, .button svg, .footer-email svg, .back-top span');
-    if (detail) gsap.to(detail, { x: 4, duration: 0.22, ease: 'power2.out', overwrite: 'auto' });
+    gsap.to(target, { y: card ? -5 : -2, duration: MOTION.hoverIn, ease: 'power3.out', overwrite: 'auto' });
+    const image = target.querySelector('.image-frame img, .project-card-image img');
+    if (image && card) gsap.to(image, { scale: 1.045, duration: MOTION.imageHover, ease: 'power2.out', overwrite: 'auto' });
+    const detail = target.querySelector('.motion-arrow, .button svg, .footer-email svg, .back-top span, .project-image-arrow, .project-card-action svg');
+    if (detail) gsap.to(detail, { x: 4, duration: MOTION.detailHover, ease: 'power2.out', overwrite: 'auto' });
   });
 
   const handleInteractionOut = contextSafe((event) => {
@@ -324,9 +342,9 @@ function App() {
     if (!target || !appRef.current?.contains(target) || (event.relatedTarget instanceof Node && target.contains(event.relatedTarget))) return;
     if (event.type.startsWith('pointer') && !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const image = target.querySelector('.image-frame img');
-    const detail = target.querySelector('.motion-arrow, .button svg, .footer-email svg, .back-top span');
-    const duration = reducedMotion ? 0 : 0.25;
+    const image = target.querySelector('.image-frame img, .project-card-image img');
+    const detail = target.querySelector('.motion-arrow, .button svg, .footer-email svg, .back-top span, .project-image-arrow, .project-card-action svg');
+    const duration = reducedMotion ? 0 : MOTION.hoverOut;
     gsap.to(target, { y: 0, duration, ease: 'power2.out', overwrite: 'auto' });
     if (image) gsap.to(image, { scale: 1, duration, ease: 'power2.out', overwrite: 'auto' });
     if (detail) gsap.to(detail, { x: 0, duration, ease: 'power2.out', overwrite: 'auto' });
@@ -371,6 +389,7 @@ function App() {
   };
 
   return <div className="app-shell" ref={appRef}>
+    <AmbientBackground />
     <div id="top" />
     <SiteHeader route={route} menuOpen={menuOpen} onToggleMenu={() => setMenuOpen((open) => !open)} onNavigate={() => setMenuOpen(false)} />
     <main id="main-content">
