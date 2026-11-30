@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { ScrollToPlugin } from 'gsap/ScrollToPlugin';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
+import { Analytics } from '@vercel/analytics/react';
 import { SiteFooter, SiteHeader } from './components/SiteChrome.jsx';
 import AmbientBackground from './components/AmbientBackground.jsx';
 import { ArrowIcon, BrandVisual } from './components/PageElements.jsx';
@@ -398,6 +399,7 @@ function App() {
       </RouteMotion>
     </main>
     <SiteFooter />
+    <Analytics />
     <div className="page-transition-curtain" ref={curtainRef} aria-hidden="true">
       <span className="curtain-index">SP / SOFTWARE · IT · DIGITAL SOLUTIONS</span>
       <BrandVisual className="curtain-wordmark" />

@@ -20,6 +20,7 @@ import {
   RouteLink,
   SectionHeading,
 } from "../components/PageElements.jsx";
+import StrategyMarquee from "../components/StrategyMarquee.jsx";
 
 export default function HomePage() {
   return (
@@ -33,6 +34,8 @@ export default function HomePage() {
         imageAlt="Technology professionals collaborating around a table"
         imageClass="home-hero-image"
       />
+
+      <StrategyMarquee />
 
       <section
         className="client-ribbon container"
