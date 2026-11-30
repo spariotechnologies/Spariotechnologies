@@ -62,7 +62,6 @@ export function PageHero({ kicker, before, accent, description, image, imageAlt,
       <p className="page-lead" data-page-intro>{description}</p>
       <div className="page-hero-actions" data-page-intro>
         <RouteLink to="/contact" className="button button-dark">Start a project <ArrowIcon diagonal /></RouteLink>
-        <span className="hero-meta">Software · IT consultancy · digital solutions</span>
       </div>
     </div>
     <figure className={`page-hero-image image-frame ${imageClass}`} data-page-artwork data-image-reveal>

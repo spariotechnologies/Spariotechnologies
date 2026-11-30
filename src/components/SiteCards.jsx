@@ -2,10 +2,9 @@ import { ArrowIcon, ImageFrame, RouteLink } from './PageElements.jsx';
 
 export function ServiceCard({ service }) {
   return <article className="service-card" data-stagger-item data-hover-card>
-    <div className="service-card-top"><span className="service-card-number">{service.number}</span><span className="service-card-category">{service.category}</span></div>
+    <div className="service-card-top"><span className="service-card-number">{service.number}</span></div>
     <h3>{service.title}</h3>
     <p>{service.value}</p>
-    <div className="service-card-bottom"><span>{service.application}</span><span className="motion-arrow"><ArrowIcon diagonal /></span></div>
   </article>;
 }
 
