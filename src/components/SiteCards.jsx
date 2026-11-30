@@ -121,6 +121,9 @@ export function ServiceCard({ service }) {
     </div>
     <h3>{service.title}</h3>
     <p>{service.value}</p>
+    <ul className="service-card-offerings" aria-label={`${service.title} offerings`}>
+      {service.offerings.map((offering) => <li key={offering}>{offering}</li>)}
+    </ul>
   </article>;
 }
 

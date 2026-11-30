@@ -1,35 +1,59 @@
 export const services = [
-  
   {
+    number: '01',
+    title: 'Software Development',
+    category: 'Custom software',
+    value: 'Software designed around your operating model, data and business rules.',
+    offerings: ['Enterprise applications', 'Custom software solutions', 'Business management systems'],
+  },
+  {
+    number: '02',
     title: 'Web Development',
     category: 'Web platforms',
     value: 'Responsive digital platforms for customers, staff and business partners.',
+    offerings: ['Corporate websites', 'Web portals', 'E-commerce platforms', 'Custom web applications'],
   },
   {
+    number: '03',
     title: 'Mobile Application Development',
     category: 'Mobile apps',
-    value: 'Android, iOS and cross-platform apps that bring services to mobile users.',
+    value: 'Android, iOS and cross-platform applications that bring services closer to mobile users.',
+    offerings: ['Customer-facing applications', 'Field operation tools', 'Digital service applications', 'Cross-platform solutions'],
   },
   {
+    number: '04',
     title: 'IT Consultancy',
     category: 'Technology advisory',
-    value: 'Practical technology guidance for modernization, integration and investment decisions.',
+    value: 'Practical guidance for modernization, integration and informed technology investment.',
+    offerings: ['IT strategy and advisory', 'Digital transformation', 'Systems integration', 'Technology planning'],
   },
   {
+    number: '05',
     title: 'Business Automation',
     category: 'Connected workflows',
     value: 'Connect routine work with systems that reduce manual handoffs and improve visibility.',
+    offerings: ['Workflow automation', 'HR and recruitment systems', 'CRM', 'ERP'],
   },
   {
+    number: '06',
     title: 'Cloud and Database Solutions',
     category: 'Cloud and data',
     value: 'Plan cloud, hosting and database foundations around your security and operating needs.',
+    offerings: ['Cloud and hosting strategy', 'Database design and management', 'Infrastructure planning'],
   },
-
   {
+    number: '07',
+    title: 'Artificial Intelligence',
+    category: 'Applied AI',
+    value: 'Integrate AI into useful business workflows with clear purpose and human oversight.',
+    offerings: ['AI integration', 'Intelligent automation', 'AI-powered business assistants', 'AI-enabled applications'],
+  },
+  {
+    number: '08',
     title: 'Software Maintenance',
     category: 'Support and continuity',
     value: 'Keep business software current with technical support, upgrades and security maintenance.',
+    offerings: ['Technical support', 'Software upgrades', 'Security maintenance', 'System monitoring'],
   },
 ];
 
@@ -73,19 +97,25 @@ export const clientSectors = [
   },
   {
     number: '02',
-    title: 'Corporate organizations',
-    value: 'Enterprise software and connected systems to support teams, operations, customers and partners.',
+    title: 'Enterprises',
+    value: 'Connected applications and systems to support teams, operations, customers and business partners.',
     examples: 'Enterprise applications · CRM and ERP · Cloud and data solutions',
   },
   {
     number: '03',
+    title: 'Non-governmental organizations',
+    value: 'Practical digital tools to coordinate programs, manage information and deliver services to communities.',
+    examples: 'Program management · Digital service platforms · Data systems',
+  },
+  {
+    number: '04',
     title: 'Small and medium-sized businesses',
     value: 'Right-sized digital tools that help growing businesses organize work and serve customers online.',
     examples: 'Business management systems · E-commerce · Mobile applications',
   },
   {
-    number: '04',
-    title: 'Private businesses',
+    number: '05',
+    title: 'Private organizations',
     value: 'Consultancy, custom development and technical support for organizations with specific technology needs.',
     examples: 'IT strategy · Automation · Software support and maintenance',
   },

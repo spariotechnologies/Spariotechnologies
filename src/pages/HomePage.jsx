@@ -64,13 +64,13 @@ export default function HomePage() {
           </RouteLink>
         </div>
         <div className="service-grid service-grid-3" data-stagger-group>
-          {services.slice(0, 6).map((service) => (
+          {services.map((service) => (
             <ServiceCard service={service} key={service.number} />
           ))}
         </div>
         <div className="section-footnote">
           <RouteLink to="/services" className="quiet-link">
-             services <ArrowIcon diagonal />
+            View all service capabilities <ArrowIcon diagonal />
           </RouteLink>
         </div>
       </section>
@@ -99,10 +99,10 @@ export default function HomePage() {
             </h2>
             <p>
               We provide software development, IT consultancy and digital
-              solutions to government institutions, corporate organizations,
-              SMEs and private businesses. Our work spans web and mobile
-              platforms, enterprise software, business automation, cloud, data
-              and technical support.
+              solutions to government institutions, enterprises, NGOs, SMEs and
+              private organizations. Our work spans web and mobile platforms,
+              enterprise software, business automation, cloud, data and
+              technical support.
             </p>
             <RouteLink to="/about" className="text-link">
               Company overview <ArrowIcon />
@@ -198,7 +198,7 @@ export default function HomePage() {
           on it.
         </p>
         <RouteLink to="/team" className="button button-light">
-          Our team <ArrowIcon diagonal />
+          Meet our team <ArrowIcon diagonal />
         </RouteLink>
       </section>
 

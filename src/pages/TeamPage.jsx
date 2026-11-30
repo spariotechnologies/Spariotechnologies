@@ -15,13 +15,12 @@ const leadEngineerProfile = {
   ],
   image: leadEngineerImage,
   imageAlt: 'Lead Engineer profile portrait supplied by Spario Technologies',
-  socialLinks: [],
 };
 
 const socialMediaManagerProfile = {
   name: 'Longjohn Blessing',
   role: 'Social Media Manager',
-  bio: 'Responsible for managing and creating content for social media platforms to engage with the audience and promote the company brand.',
+  bio: 'Coordinates Spario Technologies’ social media presence and develops communications that keep audiences informed about the company and its work.',
   expertise: [
     'Social media strategy',
     'Content creation',
@@ -30,21 +29,27 @@ const socialMediaManagerProfile = {
   ],
   image: socialMediaManagerImage,
   imageAlt: 'Social Media Manager profile portrait supplied by Spario Technologies',
-  socialLinks: [],
 };
 
 export default function TeamPage() {
   return <article className="route-page team-page">
-   <section className="page-section container team-profile-section">
-      <div className="section-intro-row">
-      </div>
+    <PageHero
+      kicker="Spario Technologies · Team and delivery capabilities"
+      before="Business context."
+      accent="Technical delivery."
+      description="Our team combines technical leadership, communications and project capabilities to help organizations plan, build and support digital systems."
+      image="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&q=88&w=1400"
+      imageAlt="Technology professionals collaborating on a project"
+      imageLabel="Business analysis · Engineering · Technical support"
+      imageClass="team-hero-image"
+    />
+    <section className="page-section container team-profile-section">
       <article className="team-profile-card" data-stagger-item data-hover-card>
         <figure className="team-profile-image" data-image-reveal>
           <img src={leadEngineerProfile.image} alt={leadEngineerProfile.imageAlt} />
 
         </figure>
         <div className="team-profile-content">
-          <div className="team-profile-kicker"></div>
           <h2>{leadEngineerProfile.name}</h2>
           <p className="team-profile-role">{leadEngineerProfile.role}</p>
           <p className="team-profile-bio">{leadEngineerProfile.bio}</p>
@@ -52,38 +57,22 @@ export default function TeamPage() {
             <h3>Areas of expertise</h3>
             <ul>{leadEngineerProfile.expertise.map((skill) => <li key={skill}>{skill}</li>)}</ul>
           </div>
-          <div className="team-profile-socials">
-            <span>Professional profiles</span>
-            {leadEngineerProfile.socialLinks.length
-              ? leadEngineerProfile.socialLinks.map((social) => <a key={social.label} href={social.href} target="_blank" rel="noreferrer">{social.label}</a>)
-              : <small>Public profile links not supplied</small>}
-          </div>
         </div>
       </article>
     </section>
     <section className="page-section container team-profile-section">
-      <div className="section-intro-row">
-        
-      </div>
       <article className="team-profile-card" data-stagger-item data-hover-card>
         <figure className="team-profile-image" data-image-reveal>
           <img src={socialMediaManagerProfile.image} alt={socialMediaManagerProfile.imageAlt} />
 
         </figure>
         <div className="team-profile-content">
-          <div className="team-profile-kicker"></div>
           <h2>{socialMediaManagerProfile.name}</h2>
           <p className="team-profile-role">{socialMediaManagerProfile.role}</p>
           <p className="team-profile-bio">{socialMediaManagerProfile.bio}</p>
           <div className="team-profile-expertise">
             <h3>Areas of expertise</h3>
             <ul>{socialMediaManagerProfile.expertise.map((skill) => <li key={skill}>{skill}</li>)}</ul>
-          </div>
-          <div className="team-profile-socials">
-            <span>Professional profiles</span>
-            {socialMediaManagerProfile.socialLinks.length
-              ? socialMediaManagerProfile.socialLinks.map((social) => <a key={social.label} href={social.href} target="_blank" rel="noreferrer">{social.label}</a>)
-              : <small>Public profile links not supplied</small>}
           </div>
         </div>
       </article>

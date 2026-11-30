@@ -23,7 +23,7 @@ export default function AboutPage() {
       <div className="container about-overview" data-scroll-reveal>
         <Eyebrow>Company overview</Eyebrow>
         <h2>Software development, IT consultancy<br /><em>and digital solutions services.</em></h2>
-        <p>Our work includes web-based platforms, mobile applications, enterprise software, business automation, database management, cloud services, systems integration, technology support, digital transformation and software training. We serve government institutions, corporate organizations, SMEs and private businesses.</p>
+        <p>Our work includes web platforms, mobile applications, enterprise software, business automation, database management, cloud services, systems integration, technology support, digital transformation and software training. We serve government institutions, enterprises, NGOs, SMEs and private organizations.</p>
         <RouteLink to="/services" className="text-link">View our services <span>↗</span></RouteLink>
       </div>
     </section>
