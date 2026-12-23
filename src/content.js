@@ -1,6 +1,6 @@
 // All site copy that repeats or is likely to change lives here.
 export const EMAIL = 'spariotechnologies@gmail.com';
-export const COMPANY = { name: 'Spario Technologies', number: 'RC - 10049757', registry: 'https://search.cac.gov.ng/' };
+export const COMPANY = { name: 'Spario Technologies', number: '10049757', registry: 'https://search.cac.gov.ng/' };
 export const MARTHIRE_URL = 'https://www.marthire.com/';
 
 export const services = [

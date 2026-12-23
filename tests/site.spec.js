@@ -200,7 +200,7 @@ test('every page shows the company registration and a link to verify it', async 
   for (const path of ['/', '/work/', '/services/', '/about/', '/contact/']) {
     await page.goto(path);
     const footer = page.getByRole('contentinfo');
-    await expect(footer.getByText('RC - 10049757')).toBeVisible();
+    await expect(footer.getByText(' 10049757')).toBeVisible();
     await expect(footer.getByRole('link', { name: /Verify us/ })).toHaveAttribute('href', 'https://search.cac.gov.ng/');
   }
 });
